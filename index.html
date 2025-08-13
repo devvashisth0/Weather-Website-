@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Weather App</h1>
+    <p class="tagline">Real-time weather using OpenWeatherMap</p>
+    <div class="search">
+      <input type="text" id="city" placeholder="Enter city name" />
+      <button id="btn">Get Weather</button>
+    </div>
+
+    <div id="result" class="card hidden">
+      <h2 id="cityName"></h2>
+      <p id="desc"></p>
+      <div class="grid">
+        <div class="metric">
+          <span class="label">Temperature</span>
+          <span class="value" id="temp"></span>
+        </div>
+        <div class="metric">
+          <span class="label">Humidity</span>
+          <span class="value" id="humidity"></span>
+        </div>
+        <div class="metric">
+          <span class="label">Wind</span>
+          <span class="value" id="wind"></span>
+        </div>
+      </div>
+      <p class="small" id="updated"></p>
+    </div>
+
+    <p id="error" class="error hidden"></p>
+
+    <footer>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
